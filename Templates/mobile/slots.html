@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appointment Slots</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #0f2a44;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .phone {
+            width: 375px;
+            height: 720px;
+            background: #f4f8fb;
+            border-radius: 25px;
+            padding: 16px;
+            position: relative;
+        }
+
+        h2 { color: #1e3a8a; }
+
+        .dates {
+            display: flex;
+            gap: 10px;
+            overflow-x: auto;
+            margin-bottom: 20px;
+        }
+
+        .date {
+            background: white;
+            padding: 12px;
+            border-radius: 12px;
+            min-width: 70px;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+            cursor: pointer;
+        }
+
+        .slots {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .slot {
+            background: white;
+            padding: 10px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .confirm {
+            position: absolute;
+            bottom: 20px;
+            left: 16px;
+            right: 16px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 16px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="phone">
+    <h2>Book Appointment</h2>
+<p style="color:gray; margin-top:-10px;">
+    Doctor: {{ doctor }}
+</p>
+
+
+    <div class="dates">
+        <div class="date">Mon<br>12</div>
+        <div class="date">Tue<br>13</div>
+        <div class="date">Wed<br>14</div>
+        <div class="date">Thu<br>15</div>
+        <div class="date">Fri<br>16</div>
+    </div>
+
+    <h2>Select Time</h2>
+
+    <div class="slots">
+        <div class="slot">10:00 AM</div>
+        <div class="slot">10:30 AM</div>
+        <div class="slot">11:00 AM</div>
+        <div class="slot">02:00 PM</div>
+        <div class="slot">02:30 PM</div>
+        <div class="slot">03:00 PM</div>
+    </div>
+
+    <button class="confirm">Confirm Appointment</button>
+</div>
+
+</body>
+</html>

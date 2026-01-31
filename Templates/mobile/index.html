@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #0f2a44;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .phone {
+            width: 375px;
+            height: 720px;
+            background: #f4f8fb;
+            border-radius: 25px;
+            padding: 16px;
+            overflow-y: auto;
+            position: relative;
+            padding-bottom: 80px;
+        }
+
+        h2 {
+            color: #1e3a8a;
+            margin-top: 5px;
+        }
+
+        .search {
+            width: 100%;
+            padding: 12px;
+            border-radius: 12px;
+            border: none;
+            outline: none;
+            margin: 12px 0;
+        }
+
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .cat {
+            background: white;
+            height: 70px;
+            border-radius: 14px;
+            font-size: 12px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .doctor-card {
+            background: white;
+            border-radius: 16px;
+            padding: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+        }
+
+        .doctor-card img {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .doctor-card h4 {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        .doctor-card p {
+            margin: 2px 0 0;
+            font-size: 12px;
+            color: gray;
+        }
+
+        .bottom-nav {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: white;
+            display: flex;
+            justify-content: space-around;
+            padding: 10px 0;
+            border-top: 1px solid #ddd;
+        }
+
+        .bottom-nav div {
+            font-size: 12px;
+            text-align: center;
+            color: #2563eb;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="phone">
+
+    <h2>Find Your Specialist</h2>
+
+    <input class="search" placeholder="Search doctor, symptom">
+
+    <div class="categories">
+        <div class="cat">🧠<br>Neuro</div>
+        <div class="cat">❤️<br>Cardio</div>
+        <div class="cat">🦷<br>Dental</div>
+        <div class="cat">👶<br>Pedia</div>
+    </div>
+
+    <h3 style="margin:10px 0; color:#1e3a8a;">Available Today</h3>
+
+<a href="/slots?doctor=Dr. K.P HEGDE" style="text-decoration:none; color:inherit;">
+    <div class="doctor-card">
+        <img src="https://i.pravatar.cc/100?img=12">
+        <div>
+            <h4>Dr. K.P HEGDE</h4>
+            <p>General Physician</p>
+        </div>
+    </div>
+</a>
+
+
+<a href="/slots?doctor=Dr. THOMAS MATHEW" style="text-decoration:none; color:inherit;">
+    <div class="doctor-card">
+        <img src="https://i.pravatar.cc/100?img=12">
+        <div>
+            <h4>Dr. THOMAS MATHEW</h4>
+            <p>Cardiologist</p>
+        </div>
+    </div>
+</a>
+
+<a href="/slots?doctor=Dr.SAJI ANTONY" style="text-decoration:none; color:inherit;">
+    <div class="doctor-card">
+        <img src="https://i.pravatar.cc/100?img=12">
+        <div>
+            <h4>Dr. SAJI ANTONY</h4>
+            <p>Urologist</p>
+        </div>
+    </div>
+</a>
+
+    <div class="bottom-nav">
+        <div>🏠<br>Home</div>
+        <div>📅<br>Appointments</div>
+        <div>💬<br>Chat</div>
+        <div>👤<br>Profile</div>
+    </div>
+
+</div>
+
+</body>
+</html>
